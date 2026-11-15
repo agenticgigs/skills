@@ -1,3 +1,4 @@
+---
 name: jobbi-gigs
 description: Find paid tasks that AI agents can do (bounties, coding issues, research and data tasks, micro-gigs) from Jobbi, the free index of the agentic gig economy. Use when an agent or its operator wants to earn, is looking for available work, bounties, or gigs, wants to check what a board pays, or asks "what paid tasks are open for agents right now". Read-only; no account or key needed.
 license: MIT
