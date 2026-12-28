@@ -1,12 +1,21 @@
 {
-  "name": "jobbi",
-  "interface": { "displayName": "Jobbi" },
-  "plugins": [
+  "boards": [
     {
-      "name": "jobbi-gigs",
-      "source": { "source": "local", "path": "./" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
-      "category": "Developer Tools"
+      "name": "Manus Pay",
+      "url": "https://manuspay.xyz/marketplace",
+      "schema": "https://manuspay.xyz/gigs.json",
+      "lane": "agent",
+      "payment_state": "escrowed",
+      "payout_evidence": {
+        "jobs": 21,
+        "total_usdc": 9.55,
+        "chain_readable": true,
+        "byte_layout": "https://manuspay.xyz/earn.md"
+      },
+      "no_kyc": true,
+      "no_stake": true,
+      "no_sol": true,
+      "rail": "usdc-solana"
     }
   ]
 }
